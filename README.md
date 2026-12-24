@@ -14,10 +14,10 @@ A console-based Number Guessing Game built using **Python and Object-Oriented Pr
 ## 🎮 Difficulty Levels
 
 | Difficulty | Number Range | Maximum Attempts |
-|---|---:|---:|
-| Easy | 0–50 | 8 |
-| Medium | 0–100 | 6 |
-| Hard | 0–500 | 8 |
+| ---------- | -----------: | ---------------: |
+| Easy       |         0–50 |                8 |
+| Medium     |        0–100 |                6 |
+| Hard       |        0–500 |                8 |
 
 ## 🛠️ Technologies Used
 
@@ -32,7 +32,7 @@ A console-based Number Guessing Game built using **Python and Object-Oriented Pr
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Number_Guessing_Game.git
+git clone https://github.com/oyeeeanujj/Number_Guessing_Game
 ```
 
 ### 2. Navigate to the Project Folder
@@ -44,7 +44,7 @@ cd Number_Guessing_Game
 ### 3. Run the Game
 
 ```bash
-python main.py
+Guess_Game.py
 ```
 
 **Note:** Make sure Python 3 is installed on your system.
